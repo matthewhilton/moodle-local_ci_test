@@ -5,7 +5,7 @@ on:
     branches: ['MOODLE_*_STABLE']
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   version:
