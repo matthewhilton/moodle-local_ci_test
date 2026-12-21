@@ -3,5 +3,5 @@ defined('MOODLE_INTERNAL') || die();
 
 function local_dummy_hello(): string
 {
-    return 'hello';
+    return 'hello world';
 }
