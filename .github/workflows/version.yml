@@ -9,15 +9,12 @@ permissions:
 
 jobs:
   version:
-    uses: matthewhilton/catalyst-moodle-workflows/.github/workflows/ci.yml@version-bump-check
+    uses: catalyst/catalyst-moodle-workflows/.github/workflows/ci.yml@use-plugin-ci-fork
     with:
-      internal_workflow_branch: version-bump-check
-      internal_workflow_repository: matthewhilton/catalyst-moodle-workflows
-      moodle_plugin_ci_repo: https://github.com/catalyst/moodle-plugin-ci.git
-      moodle_plugin_ci_ref: 391-version-validation
+      internal_workflow_branch: use-plugin-ci-fork
+      internal_workflow_repository: catalyst/catalyst-moodle-workflows
       disable_behat: true
       disable_mustache: true
-      disable_phplint: true
       disable_phpdoc: true
       disable_phpcs: true
       disable_phpunit: true
